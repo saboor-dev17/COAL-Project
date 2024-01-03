@@ -1,84 +1,153 @@
-# Smart Color Mixer
+# 🎨 Smart Color Mixer
 
-Welcome to the Smart Color Mixer project repository! This project utilizes Arduino UNO, ESP32, and RGB LED technology to create an interactive lighting experience with various color modes.
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Course-Computer%20Organization%20%26%20Assembly%20Language-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Arduino-UNO-00979D?style=for-the-badge&logo=arduino" />
+  <img src="https://img.shields.io/badge/ESP32-IoT-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IoT-ThingSpeak-brightgreen?style=for-the-badge" />
+</p>
 
-## Table of Contents
-- [Smart Color Mixer](#smart-color-mixer)
-  - [Table of Contents](#table-of-contents)
-  - [Overview](#overview)
-  - [Features](#features)
-  - [Components](#components)
-  - [Getting Started](#getting-started)
-  - [Methodology](#methodology)
-    - [Circuit Diagram](#circuit-diagram)
-    - [Data Flow Chart](#data-flow-chart)
-  - [Documentation](#documentation)
-  - [Project Video Links](#project-video-links)
-  - [GitHub Repository](#github-repository)
-  - [Contributors](#contributors)
+## 📖 Overview
 
-## Overview
+**Smart Color Mixer** is an IoT-enabled embedded systems project developed as part of the **Computer Organization & Assembly Language (COAL)** course. The project combines **Arduino UNO**, **ESP32**, and an **RGB LED module** to create an interactive lighting system that can be controlled remotely using a smartphone.
 
-The Smart Color Mixer project allows users to control an RGB LED using a smartphone with the MQTT Dash app. It features various color modes, a startup sequence, and IoT integration for remote control and cloud logging.
+The system supports multiple lighting modes, cloud-based monitoring through **ThingSpeak**, and wireless communication using the **MQTT protocol**, demonstrating the integration of embedded systems with Internet of Things (IoT) technologies.
 
-## Features
+---
 
-- Five color modes: yellow, magenta, white, sequential animation, and all LEDs off.
-- Distinctive startup sequence with a three-second beep.
-- IoT integration using ESP32 for remote control and monitoring.
-- Cloud logging of RGB LED color data on ThingSpeak.
-- Modular design for future enhancements.
+## ✨ Features
 
-## Components
+* 🎨 Multiple RGB color modes
+* 📱 Smartphone control using MQTT Dash
+* 🌐 IoT integration with ESP32
+* ☁️ Cloud data logging via ThingSpeak
+* 🔔 Startup sequence with buzzer notification
+* 🌈 Sequential RGB lighting animation
+* ⚙️ Modular hardware design for future expansion
 
-- Arduino UNO
-- ESP32 Development Board
-- Buzzer Module
-- RGB LED Module
-- Breadboard
-- Various Jumper Wires
-- 100-ohm Resistor
+---
 
-## Getting Started
+## 🎛️ Color Modes
 
-To get started with the Smart Color Mixer project, follow these steps:
-1. Clone the repository
-2. Set up the hardware components according to circuit diagram
-3. Upload the AVR and IoT module code on Arduino and ESP32 respectively
-4. Explore the various color modes
+The system supports several operating modes:
 
-For detailed instructions, refer to the [documentation](#documentation).
+* 🟡 Yellow
+* 🟣 Magenta
+* ⚪ White
+* 🌈 Sequential RGB Animation
+* ⚫ LEDs Off
 
-## Methodology
+---
 
-The methodology section explains the selection and configuration of hardware components, assembly and circuit design, programming of the AVR and IoT modules, and the integration and testing of the entire system. Read more in the [Methodology](#methodology) section.
+## 🛠️ Hardware Components
 
-### Circuit Diagram
+* Arduino UNO
+* ESP32 Development Board
+* RGB LED Module
+* Buzzer Module
+* Breadboard
+* Jumper Wires
+* 100Ω Resistor
 
-![Circuit Diagram](circuit_diagram.png)
+---
 
-### Data Flow Chart
+## 💻 Software & Technologies
 
-![Data Flow Chart](CoalDFD.png)
+* Arduino IDE
+* C/C++ (Arduino Programming)
+* ESP32
+* MQTT Protocol
+* MQTT Dash Mobile Application
+* ThingSpeak Cloud Platform
 
-## Documentation
+---
 
-Detailed documentation about the project, including explanations of the circuit design, programming logic, and system functionalities, can be found in the [Documentation](https://www.overleaf.com/read/cmzmmtzwzjmv#2f7dbc) section.
+## 🔄 System Workflow
 
-## Project Video Links
+1. The user selects a lighting mode from the MQTT Dash mobile application.
+2. The ESP32 receives the command over Wi-Fi using the MQTT protocol.
+3. The Arduino UNO processes the received command.
+4. The RGB LED changes to the selected color or animation.
+5. The current LED status is uploaded to ThingSpeak for cloud monitoring.
 
-- [YouTube Video Link Placeholder](https://youtu.be/pDtTDaCUd7E)
-- [LinkedIn Video Link Placeholder](https://www.linkedin.com/posts/muhammadwaliahmad_arduino-esp32-rgbled-activity-7148242745965400064-PseI)
-## GitHub Repository
+---
 
-Explore the project's source code, circuit diagrams, and documentation on our [GitHub repository](https://github.com/mwaliahmad/Coal-Final-Project).
+## 🚀 Getting Started
 
-## Contributors
+### Clone the Repository
 
-This project was brought to you by:
-- [Muhammad Wali Ahmad](https://github.com/mwaliahmad)
-- [Bisma Fajar](https://github.com/bismafajar816)
-- [Leena Zaheer](https://github.com/leenazaheer734)
-- [Amna Nadeem](https://github.com/amnanadeem166)
+```bash
+git clone https://github.com/saboor-dev17/COAL-Project.git
+```
 
-Feel free to contribute, report issues, or share your thoughts! 🚀
+### Hardware Setup
+
+* Assemble the circuit according to the provided circuit diagram.
+* Connect the Arduino UNO, ESP32, RGB LED, and buzzer.
+* Verify all wiring before powering the circuit.
+
+### Upload the Code
+
+* Upload the Arduino firmware using Arduino IDE.
+* Upload the ESP32 IoT code.
+* Configure Wi-Fi credentials and MQTT settings.
+
+### Run the Project
+
+Power on the circuit and control the RGB LED using the MQTT Dash mobile application.
+
+---
+
+## 📂 Project Structure
+
+```text
+COAL-Project/
+├── Arduino Code/
+├── ESP32 Code/
+├── Circuit Diagram/
+├── Documentation/
+├── Images/
+└── README.md
+```
+
+---
+
+## 📊 Project Architecture
+
+The project consists of two main modules:
+
+* **Arduino UNO** – Controls RGB LED behavior and hardware peripherals.
+* **ESP32** – Handles Wi-Fi connectivity, MQTT communication, and ThingSpeak integration.
+
+Together they create a complete IoT-enabled embedded system capable of remote monitoring and control.
+
+---
+
+## 🎯 Learning Outcomes
+
+This project demonstrates practical implementation of:
+
+* Embedded Systems Programming
+* Arduino Development
+* ESP32 Programming
+* Internet of Things (IoT)
+* MQTT Communication
+* Cloud Data Logging
+* Sensor & Peripheral Integration
+* Hardware-Software Interfacing
+
+---
+
+## 📚 Academic Project
+
+This project was developed as part of the **Computer Organization & Assembly Language (COAL)** course during the **3rd Semester** of the **BS Computer Science** program. It showcases the integration of embedded systems, wireless communication, and cloud technologies to build a smart IoT application.
+
+---
+
+## 📄 License
+
+This project is intended for educational purposes.
+
+## 📄 Author
+Abdul Saboor
